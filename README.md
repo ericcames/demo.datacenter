@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived. Its replacement is [sales.demos](https://github.com/ericcames/sales.demos).**
+>
+> Start with the [README](https://github.com/ericcames/sales.demos#readme).
+>
+> Satellite and Infoblox setup, and provisioning a Palo Alto appliance, exist only here.
+
 Datacenter 1 - A demo datacenter
 =========
 A virtual datacenter that can be with Ansible Automation Platform.  This is a framework to deploy the infrastructure needed for many different use cases.
